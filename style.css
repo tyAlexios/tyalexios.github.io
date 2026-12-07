@@ -28,21 +28,21 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 .portrait { display: block; width: clamp(8rem, 19vw, 12rem); height: auto; border-radius: 0.6rem; }
-.role { margin-bottom: 0.75rem; color: var(--accent); font-size: 0.86rem; font-weight: 750; text-transform: uppercase; }
+.role { margin-bottom: 0.75rem; color: var(--accent); font-size: 0.86rem; font-weight: 750; }
 .intro h1 {
   margin-bottom: 0.4rem;
   font-size: clamp(2.5rem, 7vw, 5rem);
   font-weight: 760;
   line-height: 1.02;
   letter-spacing: 0;
-  text-align: center;
+  text-align: left;
 }
-.intro h1 span { display: block; color: #242424; }
+.intro h1 span { display: block; color: #242424; font-size: 0.9em; font-weight: 400; }
 .intro h1 small {
   display: block;
   width: fit-content;
   max-width: 72%;
-  margin: 0.5rem auto 0;
+  margin: 0.5rem 0 0;
   color: #626766;
   font-size: 0.34em;
   font-weight: 650;
@@ -90,7 +90,6 @@ main { padding-bottom: 2rem; }
   .row { grid-template-columns: 1fr; gap: 0.25rem; }
 }
 @media (max-width: 760px) {
-  .intro h1 { font-size: clamp(2rem, 9.8vw, 3.45rem); text-align: left; }
-  .intro h1 small { margin-inline: 0; }
+  .intro h1 { font-size: clamp(2rem, 9.8vw, 3.45rem); }
   .interests { font-size: clamp(0.72rem, 3.1vw, 0.9rem); }
 }
